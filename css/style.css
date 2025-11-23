@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+img {
+    width: 100%;
+}
+body{
+    background-color: #f0e8e8;
+}
+.center{
+    background-color: #e7faf3;
+    color: black;
+    text-align: center;
+}
+.p-container p{
+    margin: 2%;
+    background-color: #fafafa;
+}
+.image-1 {
+    background-image: url("../images/puppy-1.jpg");
+}
+.image-2 {
+    background-image: url("../images/puppy-2.jpg");
+}
+
+/* Common priperty */
+
+.common-property div{
+    height: 310px;
+    width: 308px;
+    margin: 1% auto;
+}
+
+/*  1 Media Query */
+
+@media (min-width: 700px){
+    .p-container{
+        display: flex;
+    }
+    .p2 {
+        display: none;
+    }
+    .common-property{
+        display: flex;
+        width: 670px;
+        margin: 0 auto;
+    }
+    .image-2{
+        background-image: url("../images/cat.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+}
+
+/* 2 Media Query */
+
+@media (min-width:992px) {
+    .p2 {
+        display: block;
+    }
+    .p-container p{
+        background-color: #c7c2c2;
+        padding: 1%;
+    }
+    .common-property{
+        width: 800px;
+        margin: 15px auto;
+    }
+    .p-container{
+        width: 800px;
+        margin: 0 auto;
+    }
+}
